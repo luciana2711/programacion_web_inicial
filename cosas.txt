@@ -1,0 +1,3 @@
+descargamos git y git hub
+iniciar repositorio git init
+añadir mis archivos html git add .
